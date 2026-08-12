@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-800 antialiased font-sans;
+  }
+}
+
+@layer components {
+  /* Standardized dashboard card */
+  .dashboard-card {
+    @apply bg-white border border-slate-100 shadow-sm rounded-xl p-6 transition-all duration-300;
+  }
+  .dashboard-card:hover {
+    @apply shadow-md border-slate-200 -translate-y-0.5;
+  }
+  
+  /* Standardized clean sidebar */
+  .dashboard-sidebar {
+    @apply bg-white border-r border-slate-200 text-slate-800 shadow-sm;
+  }
+  
+  .nav-item {
+    @apply flex items-center space-x-3 px-4 py-3 rounded-xl transition-all duration-300 font-medium cursor-pointer text-slate-600 hover:bg-slate-50 hover:text-saffron-600;
+  }
+  .nav-item.active {
+    @apply bg-saffron-50 text-saffron-600 font-bold;
+  }
+
+  /* Standardized Recharts tooltips */
+  .recharts-tooltip-wrapper .recharts-default-tooltip {
+    @apply !bg-white/95 !backdrop-blur-sm !border !border-slate-200 !rounded-lg !shadow-lg !text-slate-800 !p-3 !text-sm;
+  }
+  .recharts-tooltip-wrapper .recharts-tooltip-item {
+    @apply !text-slate-600;
+  }
+}
+
+/* Utility to add delays to staggered animations */
+.delay-100 { animation-delay: 100ms; }
+.delay-200 { animation-delay: 200ms; }
+.delay-300 { animation-delay: 300ms; }
+.delay-400 { animation-delay: 400ms; }
+
